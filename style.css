@@ -10,8 +10,8 @@
    If a file is missing, the site shows a dark gold gradient instead.
    ===================================================== */
 :root {
-  --img-hero: url("./images/hero.jpg");         /* big photo at the top of the page */
-  --img-about: url("./images/about.jpg");       /* photo in the About section */
+  --img-hero: url("./hero.jpg");         /* big photo at the top of the page */
+  --img-about: url("./about.jpg");       /* photo in the About section */
   --img-p1: url("./images/hero.jpg");          /* Portfolio: Event Production (wide) */
   --img-p2: url("./images/photo.jpg");          /* Portfolio: Photography */
   --img-p3: url("./images/about.jpg");       /* Portfolio: Personal Branding */
