@@ -371,7 +371,7 @@ details[open] p { animation: fadeDown .4s var(--ease); }
   .play::after { left: 17px; top: 13px; border-left-width: 13px; border-top-width: 9px; border-bottom-width: 9px; }
 }
 @media (prefers-reduced-motion: reduce) { .thumb { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .thumb { opacity: 1; } }
+
 
 /* About photo: show the whole person on phones */
 @media (max-width: 1024px) {
